@@ -5,8 +5,8 @@ console.log(random)
 
 let a=console.log(letters[random])
 
-for (let i=0; 0<5 ;i++){
-   console.log("hello")
+//for (let i=0; 0<27 ;i++){
+ //  console.log("hello")
     
 
-//} bug
+//}  bug
