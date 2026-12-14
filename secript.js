@@ -29,4 +29,18 @@ for(i=0;i<a;i++){
    const generating=punctuation[random]
    console.log(generating)
 }}
+let input_letter;
+let input_number;
 
+document.getElementById("btn").onclick=function(){
+    input_letter=document.getElementById("input1").value
+    console.log(input_letter)
+
+
+
+}
+
+document.getElementById("btn2").onclick=function(){
+    input_number=document.getElementById("input2").value
+    console.log(input_number)
+}

@@ -18,17 +18,17 @@ body{
     top: 0px;
     
 }
-.input1{
+.div1{
     position: absolute;
     top: 150px;
 }
 
-.input2{
+.div2{
     position: absolute;
     top: 200px;
 }
 
-.input3{
+.div3{
     position: absolute;
     top: 250px;
 }
@@ -41,4 +41,13 @@ body{
     height: 100px;
 
 
+}
+
+.btn{
+    position: absolute;
+    top: 300px;
+    left: 30px;
+    width: 400px;
+    height: 30px;
+    border-radius: 10px;
 }
