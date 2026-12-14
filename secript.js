@@ -20,5 +20,13 @@ for(i=0;i<a;i++){
 
 
 }}
-random_letters(3)
-random_number(3)
+ 
+// punctuation marks
+const punctuation = ["!", "\"", "#", "$", "%", "&", "'", "(", ")", "*", "+", ",", "-", ".", "/", ":", ";", "<", "=", ">", "?", "@", "[", "\\", "]", "^", "_", "`", "{", "|", "}", "~"];
+function random_punctuation(a){
+for(i=0;i<a;i++){
+   const random=Math.floor(Math.random()*punctuation.length)
+   const chose=punctuation[random]
+   console.log(chose)
+}}
+
