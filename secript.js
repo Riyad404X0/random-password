@@ -58,8 +58,21 @@ document.getElementById("btn3").onclick=function(){
 }
 
 document.getElementById("btn4").onclick=function(){
-    random_letters(input_letter)
-    random_number(input_number)
-    random_punctuation(inpit_punctuation)
+    let l=random_letters(input_letter)
+    let n=random_number(input_number)
+    let p=random_punctuation(inpit_punctuation)
+    let all =l+n+p
+    let allint=parseInt(all)
+    console.log(allint)
+    
+    
+   
+    
     
 }
+function pickMany(arr, count) {
+  const copy = [...arr].sort(() => Math.random() - 0.5);   
+  return copy.slice(0, count);                              
+}
+
+pickMany(["a", "b", "c", "d", "e"], 3) 
