@@ -65,7 +65,9 @@ document.getElementById("btn4").onclick=function(){
     let n=random_number(input_number)
     let p=random_punctuation(inpit_punctuation)
     all=[l,n,p]
+    return all
     console.log(all)
+    
   
     
     
@@ -81,4 +83,3 @@ function pickMany(arr, count) {
   return copy.slice(0, count);                              
 }
 
-pickMany(["a", "b", "c", "d", "e"], 3) 
