@@ -6,6 +6,7 @@ for(i=0;i<a;i++){
     const random=Math.floor(Math.random()*letters.length)
     const generating=letters[random]
     console.log(generating)
+    return generating
 
 }}
 
@@ -17,6 +18,7 @@ for(i=0;i<a;i++){
    const random=Math.floor(Math.random()*number.length)
    const generating=number[random]
    console.log(generating)
+   return generating
 
 
 }}
@@ -28,6 +30,7 @@ for(i=0;i<a;i++){
    const random=Math.floor(Math.random()*punctuation.length)
    const generating=punctuation[random]
    console.log(generating)
+   return generating
 }}
 
 
@@ -61,14 +64,17 @@ document.getElementById("btn4").onclick=function(){
     let l=random_letters(input_letter)
     let n=random_number(input_number)
     let p=random_punctuation(inpit_punctuation)
-    let all =l+n+p
-    let allint=parseInt(all)
-    console.log(allint)
+    all=[l,n,p]
+    console.log(all)
+  
     
+    
+    
+
+
     
    
-    
-    
+ 
 }
 function pickMany(arr, count) {
   const copy = [...arr].sort(() => Math.random() - 0.5);   
