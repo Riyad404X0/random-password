@@ -29,6 +29,9 @@ for(i=0;i<a;i++){
    const generating=punctuation[random]
    console.log(generating)
 }}
+
+
+// input
 let input_letter;
 let input_number;
 let inpit_punctuation;
