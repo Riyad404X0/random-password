@@ -31,10 +31,12 @@ for(i=0;i<a;i++){
 }}
 let input_letter;
 let input_number;
+let inpit_punctuation;
 
 document.getElementById("btn").onclick=function(){
     input_letter=document.getElementById("input1").value
     console.log(input_letter)
+    return input_letter
 
 
 
@@ -43,4 +45,12 @@ document.getElementById("btn").onclick=function(){
 document.getElementById("btn2").onclick=function(){
     input_number=document.getElementById("input2").value
     console.log(input_number)
+    return input_number
 }
+
+document.getElementById("btn3").onclick=function(){
+    inpit_punctuation=document.getElementById("input3").value
+    console.log(inpit_punctuation)
+    return inpit_punctuation
+}
+
