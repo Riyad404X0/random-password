@@ -60,13 +60,37 @@ document.getElementById("btn3").onclick=function(){
     return inpit_punctuation
 }
 
+
+
+function pickMany(arr, count) {
+  const copy = [...arr].sort(() => Math.random() - 0.5);   
+  return copy.slice(0, count);                              
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 document.getElementById("btn4").onclick=function(){
     let l=random_letters(input_letter)
     let n=random_number(input_number)
     let p=random_punctuation(inpit_punctuation)
     all=[l,n,p]
-    return all
+    console.log(l,n,p)
     console.log(all)
+    
+    
+    return all
+    
     
   
     
@@ -77,9 +101,5 @@ document.getElementById("btn4").onclick=function(){
     
    
  
-}
-function pickMany(arr, count) {
-  const copy = [...arr].sort(() => Math.random() - 0.5);   
-  return copy.slice(0, count);                              
 }
 
