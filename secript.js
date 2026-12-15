@@ -89,6 +89,7 @@ document.getElementById("btn4").onclick=function(){
     let p=random_punctuation(inpit_punctuation)
     all=[l,n,p]
     console.log(l,n,p)
+    console.log(all_number=(input_letter+input_number+inpit_punctuation))
     console.log(all)
     
 
