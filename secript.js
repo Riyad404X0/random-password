@@ -40,23 +40,26 @@ let input_number;
 let inpit_punctuation;
 
 document.getElementById("btn").onclick=function(){
-    input_letter=document.getElementById("input1").value
+    input_letter=parseInt(document.getElementById("input1").value)
     console.log(input_letter)
-    return input_letter
+    
 
+    return input_letter
+    
 
 
 }
 
 document.getElementById("btn2").onclick=function(){
-    input_number=document.getElementById("input2").value
+    input_number=parseInt(document.getElementById("input2").value)
     console.log(input_number)
     return input_number
 }
 
 document.getElementById("btn3").onclick=function(){
-    inpit_punctuation=document.getElementById("input3").value
+    inpit_punctuation=parseInt(document.getElementById("input3").value)
     console.log(inpit_punctuation)
+   
     return inpit_punctuation
 }
 
@@ -88,13 +91,9 @@ document.getElementById("btn4").onclick=function(){
     console.log(l,n,p)
     console.log(all)
     
-    for (i=0;i!==all.length;i++){
-        random=Math.floor(Math.random()*all.length)
-        A=all[random]
-    }
+
     
-    
-    return all
+  
     
     
   
@@ -107,4 +106,3 @@ document.getElementById("btn4").onclick=function(){
    
  
 }
-
