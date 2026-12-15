@@ -88,6 +88,11 @@ document.getElementById("btn4").onclick=function(){
     console.log(l,n,p)
     console.log(all)
     
+    for (i=0;i!==all.length;i++){
+        random=Math.floor(Math.random()*all.length)
+        A=all[random]
+    }
+    
     
     return all
     
