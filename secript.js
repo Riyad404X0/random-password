@@ -57,3 +57,9 @@ document.getElementById("btn3").onclick=function(){
     return inpit_punctuation
 }
 
+document.getElementById("btn4").onclick=function(){
+    random_letters(input_letter)
+    random_number(input_number)
+    random_punctuation(inpit_punctuation)
+    
+}
