@@ -42,12 +42,25 @@ document.getElementById("btn4").onclick=function(){
     console.log(l)
     console.log(n)
     console.log(p)
-    all=[l+n+p]
+    all=[l]+[n]+[p]
     all_number=input_letter+input_number+input_punctuation
     last=pickMany(all,all_number)
     console.log(all_number)
     console.log(all)
     console.log(last)
+    const a=document.createElement("p")
+    a.textContent = last;
+    a.style.color = "green";
+    a.style.position="absolute"
+    a.style.top="340px"
+    a.style.left="700px"
+    a.style.padding = "10px";
+    a.style.fontSize = "50px";            
+    a.style.borderRadius = "8px";
+    document.body.appendChild(a)
+    
+        
+   
     
   
   
