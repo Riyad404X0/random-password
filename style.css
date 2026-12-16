@@ -1,79 +1,84 @@
-body{
+body {
     margin: 5;
     padding: 5;
     background-image: url(image/back.jfif);
     border-image-repeat: none;
-   
-    
-   
+
+
+
 }
+
 .anta-regular {
-  font-family: "Anta", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+    font-family: "Anta", sans-serif;
+    font-weight: 400;
+    font-style: normal;
 }
-.p1{
+
+.p1 {
     position: absolute;
     left: 1350px;
     top: 0px;
-    
+
 }
-.div1{
+
+.div1 {
     position: absolute;
     top: 150px;
 }
 
-.div2{
+.div2 {
     position: absolute;
     top: 200px;
 }
 
-.div3{
+.div3 {
     position: absolute;
     top: 250px;
 }
 
-.img1{
+.img1 {
     position: absolute;
     right: 0px;
-    top:35px;
+    top: 35px;
     width: 100px;
     height: 100px;
 
 
 }
 
-.btn{
+.btn {
     position: absolute;
     top: 150px;
     left: 400px;
-    
+
     border-radius: 10px;
 }
 
-.btn2{
+.btn2 {
     position: absolute;
     top: 200px;
     left: 400px;
-    
+
     border-radius: 10px;
 }
-.btn3{
+
+.btn3 {
     position: absolute;
     top: 250px;
     left: 500px;
-    
+
     border-radius: 10px;
 }
-.btn4{
+
+.btn4 {
     position: absolute;
     top: 305px;
     left: 150px;
-    
-    border-radius: 10px; 
+
+    border-radius: 10px;
 }
 
-.p2{
+.p2 {
     position: absolute;
     top: 290px;
     left: 10px;
