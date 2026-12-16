@@ -1,30 +1,28 @@
 // input
 let input_letter;
 let input_number;
-let inpit_punctuation;
+let input_punctuation;
 
 document.getElementById("btn").onclick=function(){
     input_letter=parseInt(document.getElementById("input1").value)
     console.log(input_letter)
-    
 
     return input_letter
-    
-
 
 }
 
 document.getElementById("btn2").onclick=function(){
     input_number=parseInt(document.getElementById("input2").value)
     console.log(input_number)
+    
     return input_number
 }
 
 document.getElementById("btn3").onclick=function(){
-    inpit_punctuation=parseInt(document.getElementById("input3").value)
-    console.log(inpit_punctuation)
+    input_punctuation=parseInt(document.getElementById("input3").value)
+    console.log(input_punctuation)
    
-    return inpit_punctuation
+    return input_punctuation
 }
 
 
@@ -38,13 +36,14 @@ function pickMany(arr, count) {
 
 
 document.getElementById("btn4").onclick=function(){
-    let l=random_letters(input_letter)
-    let n=random_number(input_number)
-    let p=random_punctuation(inpit_punctuation)
-    all=[l,n,p]
-    console.log(l,n,p)
-    console.log(all_number=(input_letter+input_number+inpit_punctuation))
-    console.log(all)
+    let l=pickMany(letters,input_letter)
+    let n=pickMany(number,input_number)
+    let p=pickMany(punctuation,input_punctuation)
+    console.log(l)
+    console.log(n)
+    console.log(p)
+  
+  
 
 }
 
@@ -76,9 +75,9 @@ for(i=0;i<a;i++){
 
 //number
 const number=["0","1","2","3","4","5","6","7","8","9"]
-function random_number(a){
+function random_number(){
 for(i=0;i<a;i++){
-   const random=Math.floor(Math.random()*parseInt(number.length))
+   const random=Math.floor(Math.random()*number.length)
    const generating=number[random]
    console.log(generating)
    return generating
