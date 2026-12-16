@@ -1,3 +1,16 @@
+// letters
+const letters = ["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z"]
+
+
+
+//number
+const number=["0","1","2","3","4","5","6","7","8","9"]
+
+ 
+// punctuation marks
+const punctuation = ["!", "\"", "#", "$", "%", "&", "'", "(", ")", "*", "+", ",", "-", ".", "/", ":", ";", "<", "=", ">", "?", "@", "[", "\\", "]", "^", "_", "`", "{", "|", "}", "~"];
+
+
 // input
 let input_letter;
 let input_number;
@@ -45,11 +58,12 @@ document.getElementById("btn4").onclick=function(){
     all=[l]+[n]+[p]
     all_number=input_letter+input_number+input_punctuation
     last=pickMany(all,all_number)
+    result=last.join("")
     console.log(all_number)
     console.log(all)
-    console.log(last)
+    console.log(result)
     const a=document.createElement("p")
-    a.textContent = last;
+    a.textContent = (`password is: ${result}`);
     a.style.color = "green";
     a.style.position="absolute"
     a.style.top="340px"
@@ -80,15 +94,5 @@ document.getElementById("btn4").onclick=function(){
 
 
 
-// letters
-const letters = ["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z"]
 
-
-
-//number
-const number=["0","1","2","3","4","5","6","7","8","9"]
-
- 
-// punctuation marks
-const punctuation = ["!", "\"", "#", "$", "%", "&", "'", "(", ")", "*", "+", ",", "-", ".", "/", ":", ";", "<", "=", ">", "?", "@", "[", "\\", "]", "^", "_", "`", "{", "|", "}", "~"];
 
