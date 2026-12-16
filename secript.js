@@ -19,6 +19,9 @@ let input_punctuation;
 document.getElementById("btn").onclick=function(){
     input_letter=parseInt(document.getElementById("input1").value)
     console.log(input_letter)
+    l=document.createElement("img")
+    l.src=("images/true.png")
+    l.body.document.appendChild(l)
 
     return input_letter
 
@@ -66,8 +69,8 @@ document.getElementById("btn4").onclick=function(){
     a.textContent = (`password is: ${result}`);
     a.style.color = "green";
     a.style.position="absolute"
-    a.style.top="340px"
-    a.style.left="700px"
+    a.style.top="300px"
+    a.style.left="0px"
     a.style.padding = "10px";
     a.style.fontSize = "50px";            
     a.style.borderRadius = "8px";

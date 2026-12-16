@@ -65,3 +65,16 @@ body{
     
     border-radius: 10px;
 }
+.btn4{
+    position: absolute;
+    top: 305px;
+    left: 150px;
+    
+    border-radius: 10px; 
+}
+
+.p2{
+    position: absolute;
+    top: 290px;
+    left: 10px;
+}
