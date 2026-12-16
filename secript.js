@@ -19,9 +19,14 @@ let input_punctuation;
 document.getElementById("btn").onclick=function(){
     input_letter=parseInt(document.getElementById("input1").value)
     console.log(input_letter)
-    l=document.createElement("img")
+    const l=document.createElement("img")
     l.src=("images/true.png")
-    l.body.document.appendChild(l)
+    document.body.appendChild(l)
+
+    l.style.position="absolute";
+    l.style.left="10px"
+    l.style.top="500px"
+  
 
     return input_letter
 
