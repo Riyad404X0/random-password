@@ -1,9 +1,9 @@
 // letters
-const letters = ["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z"];
+const letters = ["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z"]
 
 function random_letters(a){
 for(i=0;i<a;i++){
-    const random=Math.floor(Math.random()*letters.length)
+    const random=Math.floor(Math.random()*parseInt(letters.length))
     const generating=letters[random]
     console.log(generating)
     return generating
@@ -15,7 +15,7 @@ for(i=0;i<a;i++){
 const number=["0","1","2","3","4","5","6","7","8","9"]
 function random_number(a){
 for(i=0;i<a;i++){
-   const random=Math.floor(Math.random()*number.length)
+   const random=Math.floor(Math.random()*parseInt(number.length))
    const generating=number[random]
    console.log(generating)
    return generating
@@ -27,7 +27,7 @@ for(i=0;i<a;i++){
 const punctuation = ["!", "\"", "#", "$", "%", "&", "'", "(", ")", "*", "+", ",", "-", ".", "/", ":", ";", "<", "=", ">", "?", "@", "[", "\\", "]", "^", "_", "`", "{", "|", "}", "~"];
 function random_punctuation(a){
 for(i=0;i<a;i++){
-   const random=Math.floor(Math.random()*punctuation.length)
+   const random=Math.floor(Math.random()*parseInt(punctuation.length))
    const generating=punctuation[random]
    console.log(generating)
    return generating
@@ -73,16 +73,6 @@ function pickMany(arr, count) {
 
 
 
-
-
-
-
-
-
-
-
-
-
 document.getElementById("btn4").onclick=function(){
     let l=random_letters(input_letter)
     let n=random_number(input_number)
@@ -91,19 +81,5 @@ document.getElementById("btn4").onclick=function(){
     console.log(l,n,p)
     console.log(all_number=(input_letter+input_number+inpit_punctuation))
     console.log(all)
-    
 
-    
-  
-    
-    
-  
-    
-    
-    
-
-
-    
-   
- 
 }
